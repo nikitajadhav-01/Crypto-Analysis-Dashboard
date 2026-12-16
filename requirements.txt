@@ -1,0 +1,11 @@
+streamlit
+pandas
+yfinance
+plotly
+prophet
+textblob
+matplotlib
+seaborn
+scikit-learn
+feedparser
+fpdf2

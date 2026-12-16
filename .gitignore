@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.conda/
+.env
+.venv/
+venv/
+crypto_env/
+.DS_Store
