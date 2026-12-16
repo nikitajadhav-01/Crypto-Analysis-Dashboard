@@ -5,6 +5,12 @@
 An interactive \*\*Cryptocurrency Analysis Dashboard\*\* built with Python and Streamlit to explore cryptocurrency market trends, analyze historical price movements, and generate analytical reports.
 
 
+## Live Demo
+
+Explore the deployed application:
+
+**[Launch Crypto Analysis Dashboard](https://crypto-analysis-dashboard-ehkvhxtz7fu4wpvz4h6zz6.streamlit.app/)**
+
 
 \## Overview
 
